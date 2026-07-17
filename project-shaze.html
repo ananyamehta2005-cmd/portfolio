@@ -28,7 +28,12 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
 .proj-meta-item span{font-size:0.9rem;color:var(--muted)}
 .proj-content{max-width:1400px;margin:0 auto;padding:6rem 4vw}
 .proj-intro{font-family:'DM Serif Display',serif;font-size:clamp(1.3rem,2.2vw,2rem);line-height:1.55;color:var(--text);margin-bottom:5rem;font-style:italic;max-width:900px}
-.section-row{display:grid;grid-template-columns:280px 1fr;gap:6rem;margin-bottom:6rem}
+.section-row{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    margin-bottom:6rem;
+}
 .row-label{font-size:0.7rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);padding-top:0.4rem}
 .row-body h3{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:0.05em;color:var(--text);margin-bottom:1.5rem}
 .row-body p{font-size:1rem;line-height:1.9;color:var(--muted);margin-bottom:1.5rem;font-weight:300}
@@ -92,9 +97,6 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
     .section-row{grid-template-columns:1fr}
     .img-grid-2{grid-template-columns:1fr}
     .img-grid-3{grid-template-columns:1fr}
-}
-    grid-template-columns:repeat(3,1fr);
-    gap:1rem;
 }
 @media(max-width:600px){
     .design-pillars{

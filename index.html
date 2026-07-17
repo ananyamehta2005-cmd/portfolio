@@ -111,23 +111,39 @@ h1.hero-title .accent{color:var(--accent)}
 
 /* SECTION COMMON */
 section{padding:8rem 4vw}
-.section-label{font-size:0.7rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--accent);margin-bottom:1.5rem}
-.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,6rem);line-height:1;letter-spacing:0.02em;color:var(--text);margin-bottom:4rem}
+.section-label{font-size:0.rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--accent);margin-bottom:1.5rem}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,6rem);line-height:1;letter-spacing:0.02em;color:var(--text);margin-bottom:1.5rem}
 
 /* ABOUT */
 #about{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start;max-width:1400px;margin:0 auto}
 .about-left{}
-.about-photo-wrapper{position:relative}
-.about-photo{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(20%);transition:filter 0.5s}
+.about-photo-wrapper{
+  position:relative;
+  width:90%;
+  margin:0 auto;
+}
+.about-photo{
+    width:100%;
+    aspect-ratio:3/4;
+    object-fit:cover;
+    filter:grayscale(20%);
+    transition:filter 0.5s;
+    display:block;
+    margin:0 auto;
+}
 .about-photo:hover{filter:grayscale(0%)}
 .about-photo-frame{position:absolute;inset:-12px;border:1px solid var(--accent);opacity:0.3;pointer-events:none;transition:opacity 0.5s}
 .about-photo-wrapper:hover .about-photo-frame{opacity:0.7}
 .about-photo-label{position:absolute;bottom:1.5rem;left:1.5rem;background:var(--accent);color:white;padding:0.4rem 1rem;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase}
 .about-right{}
-.about-bio{font-size:1.15rem;line-height:1.9;color:var(--muted);margin-bottom:3rem;font-weight:300}
+.about-bio{font-size:1.3rem;line-height:1.9;color:var(--muted);margin-bottom:3rem;font-weight:300;text-align: justify;}
 .about-bio strong{color:var(--text);font-weight:400}
-.attrs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.attr-item{padding:1.2rem 1.5rem;border:1px solid var(--border);position:relative;overflow:hidden;transition:border-color 0.3s}
+.attrs-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1rem;
+    margin-top:24px;
+}.attr-item{padding:1.2rem 1.5rem;border:1px solid var(--border);position:relative;overflow:hidden;transition:border-color 0.3s}
 .attr-item::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform 0.3s}
 .attr-item:hover{border-color:var(--accent)}
 .attr-item:hover::before{transform:scaleY(1)}
@@ -147,8 +163,13 @@ section{padding:8rem 4vw}
 
 /* TOOLS */
 .tools-section{max-width:1400px;margin:0 auto}
-.tools-grid{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:0}
-.tool-card{display:flex;align-items:center;gap:1rem;padding:1rem 1.5rem;border:1px solid var(--border);background:var(--card);transition:all 0.3s;position:relative;overflow:hidden}
+.tools-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1rem;
+    margin-top:0;
+}
+.tool-card{display:flex;align-items:center;gap:1rem;padding:1.5rem 1.5rem;border:1px solid var(--border);background:var(--card);transition:all 0.3s;position:relative;overflow:hidden}
 .tool-card::after{content:'';position:absolute;inset:0;background:var(--accent);opacity:0;transition:opacity 0.3s}
 .tool-card:hover{border-color:var(--accent);transform:translateY(-3px)}
 .tool-card:hover::after{opacity:0.05}
@@ -174,44 +195,42 @@ section{padding:8rem 4vw}
 }
 .project-img {
     width: 100%;
-    height: 300px;
-    object-fit: contain;
+    height: 500px;
+    object-fit: cover;
     object-position: center;
     background: #111;
-    border-radius: 12px;
+    border-radius: 0;
+    display: block;
+    transition: transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.5s;
 }
-  transition:transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.5s;}
-.project-card:hover .project-img{transform:scale(1.06);filter:brightness(0.7)}
-.project-card:hover .project-info{transform:translateY(0)}
-.project-num{font-family:'Bebas Neue',sans-serif;font-size:0.8rem;letter-spacing:0.3em;color:var(--accent);margin-bottom:0.5rem}
-.project-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.5rem,3vw,2.5rem);letter-spacing:0.05em;color:var(--text);line-height:1.1;margin-bottom:0.5rem}
-.project-type{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase}
-.project-card:hover .project-arrow{opacity:1;transform:scale(1)}
-.project-card {
-  display: flex;
-  flex-direction: column;
-  gap: 1.2rem;
+.sahayog-img{
+    object-position:center 42%;
 }
 
-.project-img {
-    width: 100%;
-    height: 300px;
-    object-fit: contain;
-    object-position: center;
-    background: #111;
-    border-radius: 12px;
+.revive-img{
+    object-position:center 38%;
 }
-.project-content {
-    padding: 0;
+
+.echowear-img{
+    object-position:center 15%;
 }
-.project-img {
-    width: 100%;
-    height: 300px;
-    object-fit: contain;
-    object-position: center;
-    background: #111;
-    border-radius: 12px;
+
+.shaze-img{
+    object-position:center 45%;
 }
+
+.leopard-img{
+    object-position:center 40%;
+}
+
+.project-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+}
+
 .project-type {
   font-size: 0.85rem;
   color: var(--muted);
@@ -350,19 +369,10 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
   <div id="about">
     <div class="about-left reveal">
       <div class="about-photo-wrapper">
-       <img class="about-photo" src="images/about.jpeg" alt="Ananya Mehta">
+       <img class="about-photo" src="images/new-about.jpg" alt="Ananya Mehta">
         <div class="about-photo-frame"></div>
         <div class="about-photo-label">Ananya Mehta</div>
       </div>
-    </div>
-    <div class="about-right">
-      <p class="section-label reveal">About Me</p>
-      <h2 class="section-title reveal">INDUSTRIAL<br>PRODUCT<br><span style="color:var(--accent)">DESIGNER.</span></h2>
-      <p class="about-bio reveal reveal-delay-1">
-        Hey! I'm Ananya, a <strong>junior-year product design student</strong> who approaches problems with clarity and intent. I genuinely enjoy turning ideas into tangible outcomes and thinking through how each decision shapes the final result.
-        <br><br>
-        I naturally take <strong>ownership of projects</strong>, making sure things move forward smoothly and are carried through properly. I'm always open to exploring new directions, learning continuously, and taking on challenges that expand my perspective.
-      </p>
       <div class="attrs-grid reveal reveal-delay-2">
         <div class="attr-item">
           <div class="attr-num">01</div>
@@ -390,6 +400,43 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
         </div>
       </div>
     </div>
+    <div class="about-right">
+      <p class="section-label reveal" style="font-size:0.95rem;">About Me</p>
+      <h2 class="section-title reveal">INDUSTRIAL<br>PRODUCT<br><span style="color:var(--accent)">DESIGNER</span></h2>
+      <p class="about-bio reveal reveal-delay-1">
+        Hey! I'm Ananya, a <strong>senior-year product design student</strong> who approaches problems with clarity and intent. I genuinely enjoy turning ideas into tangible outcomes and thinking through how each decision shapes the final result.
+        <br>
+        I naturally take <strong>ownership of projects</strong>, making sure things move forward smoothly and are carried through properly. I'm always open to exploring new directions, learning continuously, and taking on challenges that expand my perspective.
+      </p>
+      <div class="tools-section">
+        <p class="section-label reveal">Tool Set</p>
+        <h2 class="section-title reveal">SOFTWARE & TOOLS</h2>
+        <div class="tools-grid">
+          <div class="tool-card reveal">
+            <img src="images/photoshop.png" class="tool-icon" alt="Adobe Photoshop">
+            <span class="tool-name">Adobe Photoshop</span>
+          </div>
+          <div class="tool-card reveal reveal-delay-1">
+            <img src="images/illustrator.png" class="tool-icon" alt="Adobe Illustrator">
+            <span class="tool-name">Adobe Illustrator</span>
+          </div>
+          <div class="tool-card reveal reveal-delay-2">
+            <img src="images/indesign.png" class="tool-icon" alt="Adobe InDesign">
+            <span class="tool-name">Adobe InDesign</span>
+          </div>
+          <div class="tool-card reveal">
+            <img src="images/fusion360.png" class="tool-icon" alt="Fusion 360"> 
+              <span class="tool-name">Fusion 360</span>
+          </div>
+          <div class="tool-card reveal reveal-delay-1">
+            <img src="images/figma.png" class="tool-icon" alt="Figma">
+            <span class="tool-name">Figma</span>
+          </div>
+          <div class="tool-card reveal reveal-delay-2">
+            <img src="images/msoffice.jpg" class="tool-icon" alt="Microsoft Office">
+            <span class="tool-name">Microsoft Office</span>
+          </div>
+    </div>
   </div>
 </section>
 
@@ -398,7 +445,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
   <div class="timeline-section">
     <div class="timeline-col reveal">
       <p class="section-label">Education</p>
-      <h3>STUDIED.</h3>
+      <h3>STUDIED</h3>
       <div class="timeline-item">
         <div class="t-dot"></div>
         <div class="t-content">
@@ -418,7 +465,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
     </div>
     <div class="timeline-col reveal reveal-delay-1">
       <p class="section-label">Experience</p>
-      <h3>WORKED.</h3>
+      <h3>WORKED</h3>
       <div class="timeline-item">
         <div class="t-dot"></div>
         <div class="t-content">
@@ -439,61 +486,28 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
   </div>
 </section>
 
-<!-- TOOLS -->
-<section>
-  <div class="tools-section">
-    <p class="section-label reveal">Tool Set</p>
-    <h2 class="section-title reveal">SOFTWARE<br>& TOOLS.</h2>
-    <div class="tools-grid">
-      <div class="tool-card reveal">
-        <img src="images/photoshop.png" class="tool-icon" alt="Adobe Photoshop">
-        <span class="tool-name">Adobe Photoshop</span>
-      </div>
-      <div class="tool-card reveal reveal-delay-1">
-        <img src="images/illustrator.png" class="tool-icon" alt="Adobe Illustrator">
-        <span class="tool-name">Adobe Illustrator</span>
-      </div>
-      <div class="tool-card reveal reveal-delay-2">
-        <img src="images/indesign.png" class="tool-icon" alt="Adobe InDesign">
-        <span class="tool-name">Adobe InDesign</span>
-      </div>
-      <div class="tool-card reveal">
-        <img src="images/fusion360.png" class="tool-icon" alt="Fusion 360"> 
-          <span class="tool-name">Fusion 360</span>
-      </div>
-      <div class="tool-card reveal reveal-delay-1">
-        <img src="images/figma.png" class="tool-icon" alt="Figma">
-        <span class="tool-name">Figma</span>
-      </div>
-      <div class="tool-card reveal reveal-delay-2">
-        <img src="images/msoffice.jpg" class="tool-icon" alt="Microsoft Office">
-        <span class="tool-name">Microsoft Office</span>
-      </div>
-      
-</section>
-
 <!-- WORK -->
 <section id="work" style="background:var(--bg2)">
   <div style="max-width:1400px;margin:0 auto">
     <p class="section-label reveal">Selected Work</p>
-    <h2 class="section-title reveal">PROJECTS.</h2>
+    <h2 class="section-title reveal">PROJECTS</h2>
 
     <div class="projects-grid reveal">
 
       <!-- 01 SAHYOG - FEATURED -->
       <a href="project-sahyog.html" class="project-card featured">
-       <img class="project-img" src="images/sahayogcover2.png" alt="Sahayog Project"> 
+       <img class="project-img sahayog-img" src="images/sahayog-new.jpg" alt="Sahayog Project"> 
         <div class="project-content">
     <div class="project-num">01</div>
     <div class="project-type">Service Design & Research</div>
-    <div class="project-name">SAHYOG</div>
+    <div class="project-name">SAHAYOG</div>
   </div>
 
 </a>
 
       <!-- 02 REVIVE -->
       <a href="project-revive.html" class="project-card">
-        <img class="project-img" src="images/revivecover.png" alt="Revive Project"> 
+        <img class="project-img revive-img" src="images/revive-new.jpg" alt="Revive Project"> 
         <div class="project-content">
     <div class="project-num">02</div>
     <div class="project-type">Medical Product Design</div>
@@ -504,7 +518,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 
       <!-- 03 ECHOWEAR -->
       <a href="project-echowear.html" class="project-card">
-       <img class="project-img" src="images/echowear.png" alt="EchoWear Project"> 
+       <img class="project-img echowear-img" src="images/echowear-new.jpg" alt="EchoWear Project"> 
         <div class="project-content">
     <div class="project-num">03</div>
     <div class="project-type">Medical Product Design</div>
@@ -515,7 +529,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 
       <!-- 04 SHAZE -->
       <a href="project-shaze.html" class="project-card">
-       <img class="project-img" src="images/shazecover.png" alt="Shaze Project"> 
+       <img class="project-img shaze-img" src="images/shaze-new.jpg" alt="Shaze Project"> 
         <div class="project-content">
     <div class="project-num">04</div>
     <div class="project-type">Luxury Product Design</div>
@@ -526,7 +540,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 
       <!-- 05 LEOPARD -->
       <a href="project-leopard.html" class="project-card">
-        <img class="project-img" src="images/leopardcover.png" alt="Leopard Form Study"> 
+        <img class="project-img leopard-img" src="images/leopard-new.jpg" alt="Leopard Form Study"> 
         <div class="project-content">
     <div class="project-num">05</div>
     <div class="project-type">Form Exploration</div>
