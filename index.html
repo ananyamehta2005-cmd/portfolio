@@ -136,6 +136,9 @@ section{padding:8rem 4vw}
 .about-photo-wrapper:hover .about-photo-frame{opacity:0.7}
 .about-photo-label{position:absolute;bottom:1.5rem;left:1.5rem;background:var(--accent);color:white;padding:0.4rem 1rem;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase}
 .about-right{}
+.mobile-about-photo{
+    display:none;
+}
 .about-bio{font-size:1.3rem;line-height:1.9;color:var(--muted);margin-bottom:3rem;font-weight:300;text-align: justify;}
 .about-bio strong{color:var(--text);font-weight:400}
 .attrs-grid{
@@ -267,9 +270,20 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 
 /* RESPONSIVE */
 @media(max-width:900px){
-  #about{grid-template-columns:1fr;gap:3rem}
-  .about-photo{aspect-ratio:1/1}
-  .timeline-section{grid-template-columns:1fr}
+
+#about{grid-template-columns:1fr;gap:3rem}
+.about-photo{aspect-ratio:1/1}
+
+.mobile-about-photo{
+    display:block;
+    margin-bottom:2rem;
+}
+
+.about-left .about-photo-wrapper{
+    display:none;
+}
+
+.timeline-section{grid-template-columns:1fr}
   .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -401,6 +415,14 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
       </div>
     </div>
     <div class="about-right">
+      <div class="mobile-about-photo">
+        <div class="about-photo-wrapper">
+          <img class="about-photo" src="images/new-about.jpg" alt="Ananya Mehta">
+          <div class="about-photo-frame"></div>
+          <div class="about-photo-label">Ananya Mehta</div>
+        </div>
+      </div>
+
       <p class="section-label reveal" style="font-size:0.95rem;">About Me</p>
       <h2 class="section-title reveal">INDUSTRIAL<br>PRODUCT<br><span style="color:var(--accent)">DESIGNER</span></h2>
       <p class="about-bio reveal reveal-delay-1">
