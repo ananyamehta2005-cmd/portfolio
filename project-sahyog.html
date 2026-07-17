@@ -97,7 +97,18 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
 .reveal{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
-@media(max-width:900px){.section-row,.section-row.reverse{grid-template-columns:1fr}.img-grid-2,.img-grid-3{grid-template-columns:1fr}.impact-grid{grid-template-columns:1fr 1fr}.proj-nav{grid-template-columns:1fr}}
+@media(max-width:900px){
+    .section-row,
+    .section-row.reverse{grid-template-columns:1fr}
+
+    .img-grid-2,
+    .img-grid-3{grid-template-columns:1fr}
+
+    .impact-grid{grid-template-columns:1fr}
+    
+    .proj-nav{grid-template-columns:1fr}
+}
+
 @media(max-width:600px){.proj-meta{gap:2rem}.outcome-box{padding:2rem}.proj-content{padding:4rem 5vw}}
 </style>
 </head>
