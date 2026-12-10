@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Echowear — Ananya Mehta</title>
@@ -83,6 +84,7 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
 @media(max-width:900px){.section-row{grid-template-columns:1fr}.img-grid-2,.img-grid-4{grid-template-columns:1fr 1fr}.feature-grid{grid-template-columns:1fr 1fr}.proj-nav{grid-template-columns:1fr}}
 @media(max-width:600px){.img-grid-4{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="cursor" id="cursor"></div>
@@ -96,7 +98,7 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
   <img class="proj-hero-bg" src="echowear/hero.png" alt="Echowear">
   <div class="proj-hero-grad"></div>
   <div class="proj-hero-content">
-    <div class="proj-category">03 — Medical Product Design</div>
+    <div class="proj-category">05 — Medical Product Design</div>
     <div class="proj-title">ECHOWEAR</div>
     <div class="proj-meta">
       <div class="proj-meta-item"><label>Type</label><span>Group Project</span></div>
@@ -246,5 +248,6 @@ animRing()
 const obs=new IntersectionObserver(e=>{e.forEach(r=>{if(r.isIntersecting)r.target.classList.add('visible')})},{threshold:0.1})
 document.querySelectorAll('.reveal').forEach(r=>obs.observe(r))
 </script>
+<script src="theme.js"></script>
 </body>
 </html>

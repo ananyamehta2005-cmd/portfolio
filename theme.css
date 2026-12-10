@@ -1,0 +1,63 @@
+/* Light / dark mode. Dark is the default; light is applied with
+   <html data-theme="light">. Loaded after each page's own styles. */
+.nav-right{display:flex;align-items:center;gap:1.75rem}
+.theme-toggle{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .3s,color .3s,transform .3s;flex-shrink:0;padding:0}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent);transform:rotate(-12deg)}
+.theme-toggle svg{width:17px;height:17px}
+.theme-toggle .sun{display:none}
+html[data-theme="light"] .theme-toggle .sun{display:block}
+html[data-theme="light"] .theme-toggle .moon{display:none}
+html{transition:background-color .3s}
+body{transition:background-color .35s ease,color .35s ease}
+
+html[data-theme="light"]{
+  --bg:#f4f1eb;--bg2:#ebe7df;--bg3:#e2ddd2;--card:#fbfaf7;
+  --text:#17160f;--muted:#5f5d55;--border:#d8d2c6;
+  --accent:#b8321f;--accent2:#c9432c;
+  color-scheme:light;
+}
+html[data-theme="light"] body{background:var(--bg);color:var(--text)}
+
+/* nav: a solid light bar instead of the dark fade */
+html[data-theme="light"] nav::after{background:rgba(244,241,235,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+
+/* project heroes stay dark (they sit on photos) */
+html[data-theme="light"] .proj-hero{--bg:#0a0a08;--text:#f0ede8;--muted:#b9b8b1;--border:#2a2a26;color:#f0ede8;background:#0a0a08}
+html[data-theme="light"] .proj-hero .proj-title,
+html[data-theme="light"] .proj-hero .proj-sub{color:#f0ede8}
+html[data-theme="light"] .proj-hero + *{margin-top:0}
+
+/* softer frames around images on the older project pages */
+html[data-theme="light"] .img-full,
+html[data-theme="light"] .img-grid-2 img,
+html[data-theme="light"] .img-grid-3 img{background:var(--bg3)!important}
+
+/* text that was hard-coded for the dark theme */
+html[data-theme="light"] .link-feature em,
+html[data-theme="light"] .proto-link em{color:var(--muted)}
+html[data-theme="light"] .chip{color:var(--text)}
+html[data-theme="light"] .card:hover{border-color:#bdb6a8}
+html[data-theme="light"] .hero-tag{color:var(--muted)!important}
+html[data-theme="light"] .rating.good{color:#2f7a3a;border-color:#9cc7a2}
+html[data-theme="light"] .rating.strong{color:#1f7a5c;border-color:#8cc8b3}
+html[data-theme="light"] .phone img,
+html[data-theme="light"] .screen{box-shadow:0 14px 30px rgba(40,30,10,.16)}
+html[data-theme="light"] .link-feature{background:linear-gradient(160deg,rgba(184,50,31,.1),rgba(184,50,31,.02))}
+html[data-theme="light"] .link-feature:hover{background:linear-gradient(160deg,rgba(184,50,31,.18),rgba(184,50,31,.04))}
+html[data-theme="light"] .about-photo{filter:none}
+
+/* Responsive safety net for all pages */
+html{overflow-x:clip}
+.img-grid-2>*,.img-grid-3>*{min-width:0}
+.img-grid-2 img,.img-grid-3 img{max-width:100%}
+@media(max-width:600px){
+  #hero .hero-content{padding:60px 0}
+  h1.hero-title{font-size:clamp(3.4rem,18vw,5rem)}
+}
+@media(max-width:600px){
+  .feature-grid,.tech-grid{grid-template-columns:1fr!important}
+  .feature-grid>*,.tech-grid>*{min-width:0}
+  .contact-link{padding:1rem 1.25rem!important;font-size:.78rem!important;letter-spacing:.06em!important;max-width:100%}
+  .contact-link span{overflow-wrap:anywhere}
+  .eyebrow span{white-space:normal!important;letter-spacing:.2em!important}
+}

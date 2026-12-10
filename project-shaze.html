@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shazé Barware — Ananya Mehta</title>
@@ -181,6 +182,7 @@ body{
         grid-template-columns:1fr;
     }
 }</style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="cursor" id="cursor"></div>
@@ -194,7 +196,7 @@ body{
   <img class="proj-hero-bg" src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1800&q=80" alt="Shaze Barware">
   <div class="proj-hero-grad"></div>
   <div class="proj-hero-content">
-    <div class="proj-category">04 — Luxury Product Design</div>
+    <div class="proj-category">06 — Luxury Product Design</div>
     <div class="proj-title">SHAZÉ<br>BARWARE</div>
     <div class="proj-meta">
       <div class="proj-meta-item"><label>Type</label><span>Individual Project</span></div>
@@ -306,5 +308,6 @@ animRing()
 const obs=new IntersectionObserver(e=>{e.forEach(r=>{if(r.isIntersecting)r.target.classList.add('visible')})},{threshold:0.1})
 document.querySelectorAll('.reveal').forEach(r=>obs.observe(r))
 </script>
+<script src="theme.js"></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sahyog — Ananya Mehta</title>
@@ -110,7 +111,16 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
 }
 
 @media(max-width:600px){.proj-meta{gap:2rem}.outcome-box{padding:2rem}.proj-content{padding:4rem 5vw}}
+.proto-link{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;padding:1.75rem 2rem;margin:-2rem 0 5rem;border:1px solid var(--accent);background:linear-gradient(160deg,rgba(192,57,43,.16),rgba(192,57,43,.03));text-decoration:none;transition:transform .3s,background .3s;max-width:900px}
+.proto-link:hover{transform:translateY(-3px);background:linear-gradient(160deg,rgba(192,57,43,.3),rgba(192,57,43,.06))}
+.proto-link small{display:block;font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent2);margin-bottom:.5rem}
+.proto-link strong{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.8rem;letter-spacing:.04em;color:var(--text)}
+.proto-link em{display:block;font-style:normal;font-size:.85rem;color:#b9b8b1;margin-top:.3rem}
+.proto-link span.go{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--text)}
+.proto-link span.go::after{content:' ↗';color:var(--accent2)}
+@media(max-width:600px){.proto-link{padding:1.4rem;margin:-1rem 0 4rem}}
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="cursor" id="cursor"></div>
@@ -126,7 +136,7 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
   <img class="proj-hero-bg" src="sahayog/herosahayog.jpg">
   <div class="proj-hero-grad"></div>
   <div class="proj-hero-content">
-    <div class="proj-category">01 — Service Design & Research</div>
+    <div class="proj-category">03 — Service Design &amp; Research</div>
     <div class="proj-title">SAHYOG</div>
     <div class="proj-meta">
       <div class="proj-meta-item"><label>Type</label><span>Group Project</span></div>
@@ -141,6 +151,11 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
   <p class="proj-intro reveal">
     "A phygital cooperative model designed to improve financial access, vendor reliability, and business stability through collective trust and digital transparency."
   </p>
+
+  <a class="proto-link reveal" href="https://ananyamehta2005-cmd.github.io/sahayog-prototype/" target="_blank" rel="noopener" data-embed="wide" data-title="Sahayog Prototype">
+    <div><small>Mid-fidelity prototype</small><strong>Try the Sahayog app</strong><em>The interactive prototype we used for moderated user testing</em></div>
+    <span class="go">Open prototype</span>
+  </a>
 
   <!-- CHALLENGE -->
   <div class="section-row reveal">
@@ -283,9 +298,9 @@ nav::after{content:'';position:absolute;inset:0;background:linear-gradient(to bo
 
 <!-- PROJECT NAV -->
 <div class="proj-nav">
-  <a class="proj-nav-link" href="index.html">
-    <span>← Back to</span>
-    <strong>ALL PROJECTS</strong>
+  <a class="proj-nav-link" href="project-bmc.html">
+    <span>← Previous Project</span>
+    <strong>BMC BUILDING SAFETY</strong>
   </a>
   <a class="proj-nav-link pn-next" href="project-revive.html">
     <span>Next Project →</span>
@@ -302,5 +317,7 @@ animRing()
 const obs=new IntersectionObserver(e=>{e.forEach(r=>{if(r.isIntersecting)r.target.classList.add('visible')})},{threshold:0.1})
 document.querySelectorAll('.reveal').forEach(r=>obs.observe(r))
 </script>
+<script src="embed.js"></script>
+<script src="theme.js"></script>
 </body>
 </html>

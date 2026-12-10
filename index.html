@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ananya Mehta — Industrial Product Designer</title>
+<title>Ananya Mehta — Product &amp; UI/UX Designer</title>
+<meta name="description" content="Portfolio of Ananya Mehta, a product and UI/UX designer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -167,6 +169,22 @@ section{padding:8rem 4vw}
 .t-place{font-size:0.85rem;color:var(--muted)}
 .t-year{font-size:0.75rem;letter-spacing:0.15em;color:var(--accent);margin-top:0.25rem}
 
+
+/* RESEARCH */
+.research-block{max-width:1400px;margin:5rem auto 0}
+.research-block h3{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:0.1em;color:var(--accent);margin-bottom:2rem}
+.paper-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.paper{border:1px solid var(--border);background:var(--card);padding:2rem;display:flex;flex-direction:column;gap:1rem;position:relative;overflow:hidden;transition:border-color 0.3s}
+.paper::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform 0.3s}
+.paper:hover{border-color:var(--accent)}
+.paper:hover::before{transform:scaleY(1)}
+.paper-status{display:inline-flex;align-self:flex-start;font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:0.3rem 0.7rem}
+.paper-title{font-family:'DM Serif Display',serif;font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.45;color:var(--text)}
+.paper-venue{font-size:0.85rem;color:var(--muted);line-height:1.6}
+.paper-link{margin-top:auto;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text);text-decoration:none}
+.paper-link span{color:var(--accent)}
+.paper-link:hover{color:var(--accent)}
+
 /* TOOLS */
 .tools-section{max-width:1400px;margin:0 auto}
 .tools-grid{
@@ -223,6 +241,14 @@ section{padding:8rem 4vw}
 
 .shaze-img{
     object-position:center 45%;
+}
+
+.factica-img{
+    object-position:center center;
+}
+
+.bmc-img{
+    object-position:center center;
 }
 
 .leopard-img{
@@ -292,6 +318,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 }
 
 .timeline-section{grid-template-columns:1fr}
+.paper-grid{grid-template-columns:1fr}
   .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -327,6 +354,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
   .contact-links{flex-direction:column;align-items:center}
 }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -361,7 +389,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
   <div class="hero-bg"></div>
   <div class="hero-noise"></div>
   <div class="hero-content">
-    <p class="hero-tag">Industrial Product Designer · Mumbai · 2026</p>
+    <p class="hero-tag">Product &amp; UI/UX Designer · Mumbai · 2026</p>
     <h1 class="hero-title">
       <span>BUILDING</span>
       <span>WITH</span>
@@ -447,11 +475,11 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
       </div>
 
       <p class="section-label reveal" style="font-size:0.95rem;">About Me</p>
-      <h2 class="section-title reveal">INDUSTRIAL<br>PRODUCT<br><span style="color:var(--accent)">DESIGNER</span></h2>
+      <h2 class="section-title reveal">PRODUCT &amp;<br>UI/UX<br><span style="color:var(--accent)">DESIGNER</span></h2>
       <p class="about-bio reveal reveal-delay-1">
-        Hey! I'm Ananya, a <strong>senior-year product design student</strong> who approaches problems with clarity and intent. I genuinely enjoy turning ideas into tangible outcomes and thinking through how each decision shapes the final result.
+        Hey! I'm Ananya, a <strong>senior-year product design student</strong> who believes the best design feels obvious once it exists. I begin by understanding: the people, their context and the system around a problem, because <strong>research is what gives every decision its reason</strong>. Then I carry that clarity through to execution, where ideas are tested against real use.
         <br>
-        I naturally take <strong>ownership of projects</strong>, making sure things move forward smoothly and are carried through properly. I'm always open to exploring new directions, learning continuously, and taking on challenges that expand my perspective.
+        I enjoy taking something tangled, a workflow, a process or a problem, and <strong>reducing it to its simplest, most intuitive form</strong>, so that it feels accessible and easy to understand for anyone who meets it. If something needs explaining, I treat that as a design problem. I take ownership of what I make, stay curious, and keep refining until nothing feels unnecessary.
       </p>
 
       <div class="mobile-attrs-grid">
@@ -563,6 +591,24 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
       </div>
     </div>
   </div>
+  <div class="research-block reveal">
+    <p class="section-label">Research</p>
+    <h3>PUBLISHED RESEARCH</h3>
+    <div class="paper-grid">
+      <article class="paper">
+        <span class="paper-status">Accepted · ICoRD'27</span>
+        <div class="paper-title">Reimagining Organ Transport in India: A Design-Led Approach to Safer and Smarter Preservation</div>
+        <div class="paper-venue">International Conference on Research into Design (ICoRD'27), Indian Institute of Science (IISc), Bengaluru</div>
+        <a class="paper-link" href="project-revive.html">Related project: Revive <span>→</span></a>
+      </article>
+      <article class="paper">
+        <span class="paper-status">Accepted · ICoRD'27</span>
+        <div class="paper-title">Sahayog: Leveraging Rotational Credit and Trusted Vendor Networks to Formalize Women's Micro-Enterprise Growth</div>
+        <div class="paper-venue">International Conference on Research into Design (ICoRD'27), Indian Institute of Science (IISc), Bengaluru</div>
+        <a class="paper-link" href="project-sahyog.html">Related project: Sahayog <span>→</span></a>
+      </article>
+    </div>
+  </div>
 </section>
 
 <!-- WORK -->
@@ -573,59 +619,75 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 
     <div class="projects-grid reveal">
 
-      <!-- 01 SAHYOG - FEATURED -->
-      <a href="project-sahyog.html" class="project-card featured">
-       <img class="project-img sahayog-img" src="images/sahayog-new.jpg" alt="Sahayog Project"> 
+      <!-- 01 FACTICA -->
+      <a href="project-factica.html" class="project-card">
+        <img class="project-img factica-img" src="images/factica-new.jpg" alt="Factica app and floor kiosk screens">
         <div class="project-content">
-    <div class="project-num">01</div>
-    <div class="project-type">Service Design & Research</div>
-    <div class="project-name">SAHAYOG</div>
-  </div>
+          <div class="project-num">01</div>
+          <div class="project-type">Systems &amp; Service Design · UI/UX</div>
+          <div class="project-name">FACTICA</div>
+        </div>
+      </a>
 
-</a>
+      <!-- 02 BMC HOUSING SAFETY KIOSK -->
+      <a href="project-bmc.html" class="project-card">
+        <img class="project-img bmc-img" src="images/bmc-new.jpg" alt="BMC building safety kiosk in front of the BMC headquarters">
+        <div class="project-content">
+          <div class="project-num">02</div>
+          <div class="project-type">Inclusive UI/UX · VR · Product</div>
+          <div class="project-name">BMC BUILDING SAFETY &amp; AWARENESS</div>
+        </div>
+      </a>
 
-      <!-- 02 REVIVE -->
+      <!-- 03 SAHAYOG -->
+      <a href="project-sahyog.html" class="project-card">
+        <img class="project-img sahayog-img" src="images/sahayog-new.jpg" alt="Sahayog Project">
+        <div class="project-content">
+          <div class="project-num">03</div>
+          <div class="project-type">Service Design &amp; Research</div>
+          <div class="project-name">SAHAYOG</div>
+        </div>
+      </a>
+
+      <!-- 04 REVIVE -->
       <a href="project-revive.html" class="project-card">
-        <img class="project-img revive-img" src="images/revive-new.jpg" alt="Revive Project"> 
+        <img class="project-img revive-img" src="images/revive-new.jpg" alt="Revive Project">
         <div class="project-content">
-    <div class="project-num">02</div>
-    <div class="project-type">Medical Product Design</div>
-    <div class="project-name">REVIVE</div>
-  </div>
+          <div class="project-num">04</div>
+          <div class="project-type">Medical Product Design</div>
+          <div class="project-name">REVIVE</div>
+        </div>
+      </a>
 
-</a>
-
-      <!-- 03 ECHOWEAR -->
+      <!-- 05 ECHOWEAR -->
       <a href="project-echowear.html" class="project-card">
-       <img class="project-img echowear-img" src="images/echowear-new.jpg" alt="EchoWear Project"> 
+        <img class="project-img echowear-img" src="images/echowear-new.jpg" alt="EchoWear Project">
         <div class="project-content">
-    <div class="project-num">03</div>
-    <div class="project-type">Medical Product Design</div>
-    <div class="project-name">ECHOWEAR</div>
-  </div>
+          <div class="project-num">05</div>
+          <div class="project-type">Medical Product Design</div>
+          <div class="project-name">ECHOWEAR</div>
+        </div>
+      </a>
 
-</a>
-
-      <!-- 04 SHAZE -->
+      <!-- 06 SHAZE -->
       <a href="project-shaze.html" class="project-card">
-       <img class="project-img shaze-img" src="images/shaze-new.jpg" alt="Shaze Project"> 
+        <img class="project-img shaze-img" src="images/shaze-new.jpg" alt="Shaze Project">
         <div class="project-content">
-    <div class="project-num">04</div>
-    <div class="project-type">Luxury Product Design</div>
-    <div class="project-name">SHAZE</div>
-  </div>
+          <div class="project-num">06</div>
+          <div class="project-type">Luxury Product Design</div>
+          <div class="project-name">SHAZE</div>
+        </div>
+      </a>
 
-</a>
-
-      <!-- 05 LEOPARD -->
+      <!-- 07 LEOPARD -->
       <a href="project-leopard.html" class="project-card">
-        <img class="project-img leopard-img" src="images/leopard-new.jpg" alt="Leopard Form Study"> 
+        <img class="project-img leopard-img" src="images/leopard-new.jpg" alt="Leopard Form Study">
         <div class="project-content">
-    <div class="project-num">05</div>
-    <div class="project-type">Form Exploration</div>
-    <div class="project-name">LEOPARD</div>
-  </div>
-</a>
+          <div class="project-num">07</div>
+          <div class="project-type">Form Exploration</div>
+          <div class="project-name">LEOPARD</div>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -652,7 +714,7 @@ footer p{font-size:0.8rem;color:var(--muted);letter-spacing:0.1em}
 </section>
 
 <footer>
-  <p>© 2026 Ananya Mehta — Industrial Product Designer</p>
+  <p>© 2026 Ananya Mehta — Product &amp; UI/UX Designer</p>
   <p style="color:var(--accent)">BUILDING WITH INTENT.</p>
 </footer>
 
@@ -717,5 +779,6 @@ window.addEventListener('scroll',()=>{
   }
 })
 </script>
+<script src="theme.js"></script>
 </body>
 </html>
