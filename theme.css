@@ -61,3 +61,14 @@ html{overflow-x:clip}
   .contact-link span{overflow-wrap:anywhere}
   .eyebrow span{white-space:normal!important;letter-spacing:.2em!important}
 }
+
+/* ---------- HOMEPAGE on phones: lighter ---------- */
+@media(max-width:600px){
+  .about-bio{text-align:left!important;font-size:1.05rem!important;line-height:1.75!important}
+  .attrs-grid,.mobile-attrs-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.6rem!important}
+  .attr-item{padding:.9rem .85rem!important}
+  .attr-text{font-size:.78rem!important}
+  .projects-grid{grid-template-columns:1fr!important;gap:2.5rem!important}
+  .project-img{height:auto!important;aspect-ratio:4/3;width:100%}
+  .project-name{font-size:1.8rem!important;line-height:1.05}
+}

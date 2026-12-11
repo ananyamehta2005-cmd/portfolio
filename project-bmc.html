@@ -34,7 +34,7 @@
     <h1 class="proj-title long">BMC Building Safety<br>&amp; Awareness</h1>
     <p class="proj-sub">Know your building, before it falls. An inclusive, self-service kiosk for Mumbai's ward offices, designed for the resident least likely to own a smartphone and experienced in VR.</p>
     <div class="proj-meta">
-      <div><label>Team</label><span>Ananya, Divyanshi, Harshith, Pranjay</span></div>
+      <div><label>Type</label><span>Group Project</span></div>
       <div><label>Scope</label><span>HMI audit · Kiosk UI · VR environment · Kiosk form</span></div>
       <div><label>Context</label><span>Public safety · Mumbai ward offices</span></div>
     </div>
@@ -76,7 +76,7 @@
     <div class="eyebrow reveal"><span>01 · Context</span></div>
     <h2 class="h2 reveal">Mumbai rates its buildings. Residents never get the message.</h2>
     <p class="lede reveal">Every monsoon, the BMC classifies thousands of structures as C1 to C3 under Section 354 of the MMC Act, 1888. Yet the warning reaches citizens as a legal-English paper notice on a wall, and as ward-wise PDF lists that nobody can search.</p>
-    <div class="grid g3 block reveal">
+    <div class="grid g3 block reveal stats">
       <div class="stat"><b>1,236</b><span>Dilapidated structures in one pre-monsoon survey, up 29%</span></div>
       <div class="stat"><b>14,000+</b><span>Safety notices issued in a single season</span></div>
       <div class="stat"><b>21.1%</b><span>Of people surveyed know where to verify a building</span></div>
@@ -89,16 +89,18 @@
     </div>
 
     <div class="block reveal">
-      <span class="sub-label">Who we designed for</span>
-      <div class="grid g2">
-        <div class="card accent"><span class="num">Primary user</span><h4>Kamla Salvi, 62</h4><p>Tenant in a C1-listed chawl, Marathi-speaking, 40 years in the building, low digital comfort.</p><p style="margin-top:.8rem;font-family:'DM Serif Display',serif;font-style:italic;color:var(--text);font-size:1.02rem">"They pasted a paper on our wall in English. Nobody came to explain it to us."</p></div>
-        <div class="card accent"><span class="num">Secondary user</span><h4>Rujuta Krishnan, 45</h4><p>Renting a flat in Mumbai for her son, high digital comfort, relies on brokers today.</p><p style="margin-top:.8rem;font-family:'DM Serif Display',serif;font-style:italic;color:var(--text);font-size:1.02rem">"I spoke to brokers, but I don't know if the building he's showing is safe."</p></div>
+      <span class="sub-label">Who we designed for · residents of Mumbai</span>
+      
+    <div class="grid g2 swipe">
+        <div class="card accent"><span class="num">Primary users</span><h4>Long-time residents of older buildings</h4><p>Tenants in C1-listed chawls and ageing buildings, often elderly, Marathi or Hindi-speaking, with low digital comfort.</p><p style="margin-top:.8rem;font-family:'DM Serif Display',serif;font-style:italic;color:var(--text);font-size:1.02rem">"They pasted a paper on our wall in English. Nobody came to explain it to us."</p></div>
+        <div class="card accent"><span class="num">Secondary users</span><h4>Renters and families checking a building</h4><p>People renting or buying in Mumbai, comfortable with technology, who rely on brokers for safety information today.</p><p style="margin-top:.8rem;font-family:'DM Serif Display',serif;font-style:italic;color:var(--text);font-size:1.02rem">"I spoke to brokers, but I don't know if the building they're showing is safe."</p></div>
       </div>
     </div>
 
     <div class="block reveal">
       <span class="sub-label">The current interaction · four breaks</span>
-      <div class="grid g4">
+      
+    <div class="grid g4 swipe">
         <div class="card"><span class="num">01</span><h4>Can't find it</h4><p>Status sits in scanned, ward-wise PDF lists with no address-level search.</p></div>
         <div class="card"><span class="num">02</span><h4>Can't read it</h4><p>Legal-English notices and technical codes, with no spoken or visual explanation.</p></div>
         <div class="card"><span class="num">03</span><h4>Can't trust it</h4><p>49.1% learn about building safety from the news; brokers fill the gap.</p></div>
@@ -127,12 +129,14 @@
       <p class="lede">The first touch picks English, Hindi or Marathi, and read-aloud switches voice with it. Before searching, residents learn what C1 to C3 mean on four plain-language cards, so the result never arrives as an unexplained code.</p>
     </div>
     <figure class="block reveal"><div class="screen"><img src="bmc/ui-01-language.jpg" alt="Language selection screen with the BMC headquarters photo" loading="lazy"></div><figcaption><b>01</b>Choose your language</figcaption></figure>
-    <div class="grid g3 block reveal">
+    
+    <div class="grid g3 block reveal swipe media">
       <figure><div class="screen"><img src="bmc/ui-02-awareness.jpg" alt="Building safety awareness screen in English" loading="lazy"></div><figcaption><b>02</b>Know your building's safety status</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-02-awareness-hi.jpg" alt="Awareness screen in Hindi" loading="lazy"></div><figcaption><b>02</b>The same screen in Hindi</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-02-awareness-mr.jpg" alt="Awareness screen in Marathi" loading="lazy"></div><figcaption><b>02</b>The same screen in Marathi</figcaption></figure>
     </div>
-    <div class="grid g2 block reveal">
+    
+    <div class="grid g2 block reveal swipe media">
       <figure><div class="screen"><img src="bmc/ui-03-search.jpg" alt="Search your building screen" loading="lazy"></div><figcaption><b>03</b>Search by name or PIN, by voice, or on the map</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-03-suggest.jpg" alt="Search suggestions with on-screen keyboard" loading="lazy"></div><figcaption><b>03</b>Live suggestions and an on-screen keyboard</figcaption></figure>
     </div>
@@ -144,7 +148,8 @@
       <p class="lede">The building overview brings the rating, photos, official notices, history and latest updates into one place. Where data is missing it says "Not supplied" rather than leaving a blank. Residents can listen, print a copy to take home, or send the status to family by SMS. The map always comes with a full list, so nobody depends on map gestures.</p>
     </div>
     <figure class="block reveal"><div class="screen"><img src="bmc/ui-04-building.jpg" alt="Building overview screen" loading="lazy"></div><figcaption><b>04</b>Building overview · rating, notices, history, location</figcaption></figure>
-    <div class="grid g2 block reveal">
+    
+    <div class="grid g2 block reveal swipe media">
       <figure><div class="screen"><img src="bmc/ui-05-share.jpg" alt="Share building status by SMS" loading="lazy"></div><figcaption><b>05</b>Share the status by SMS</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-06-map.jpg" alt="Mumbai map explorer with a list of buildings" loading="lazy"></div><figcaption><b>06</b>Map explorer with filters and a full list</figcaption></figure>
     </div>
@@ -155,7 +160,8 @@
       <h3 class="h3">No dead ends. Every miss has a next step.</h3>
       <p class="lede">"Not found" says plainly that no match is <strong>not a safety verdict</strong>, then offers four ways forward: search again, request verification, track an earlier request, or get help. A short form ends in a request ID that residents can track a month later. Help, including the 1916 helpline and the ward directory, is one tap from every screen.</p>
     </div>
-    <div class="grid g2 block reveal">
+    
+    <div class="grid g2 block reveal swipe media">
       <figure><div class="screen"><img src="bmc/ui-07-notfound.jpg" alt="Building not found screen" loading="lazy"></div><figcaption><b>07</b>Not found, never read as "safe"</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-08-verify.jpg" alt="Request verification review step" loading="lazy"></div><figcaption><b>08</b>Request verification · review before submitting</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-09-track.jpg" alt="Request ID and tracking" loading="lazy"></div><figcaption><b>09</b>A request ID, then tracking and follow-up</figcaption></figure>
@@ -167,7 +173,8 @@
       <div class="flow-head"><b>Night mode</b><span class="sub-label" style="margin:0">Glare &amp; low vision</span></div>
       <p class="lede">Every screen has a dark mode for glare-heavy halls and low-vision visitors, without changing the layout people have already learnt.</p>
     </div>
-    <div class="grid g3 block reveal">
+    
+    <div class="grid g3 block reveal swipe media">
       <figure><div class="screen"><img src="bmc/ui-dark-language.jpg" alt="Language screen in night mode" loading="lazy"></div><figcaption><b>11</b>Language · night</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-dark-awareness.jpg" alt="Awareness screen in Marathi, night mode" loading="lazy"></div><figcaption><b>11</b>Awareness · night, Marathi</figcaption></figure>
       <figure><div class="screen"><img src="bmc/ui-dark-building.jpg" alt="Building overview in night mode" loading="lazy"></div><figcaption><b>11</b>Building overview · night</figcaption></figure>
@@ -185,6 +192,8 @@
           <div class="rh">Feedback</div><div>Whole screen switches; read-aloud ready</div><div>Plain-language meaning for each rating</div><div>Visible "listening" state; heard text is editable</div><div>"Not supplied" wherever data is missing</div><div>Confirmation and a trackable status</div>
         </div>
       </div>
+
+      <div class="grid swipe flow-cards"><div class="card"><span class="num">01 Choose</span><ul><li><strong>User action:</strong> Taps English, Hindi or Marathi</li><li><strong>System response:</strong> Loads the interface and voice in that language</li><li><strong>Feedback:</strong> Whole screen switches; read-aloud ready</li></ul></div><div class="card"><span class="num">02 Learn</span><ul><li><strong>User action:</strong> Reads or listens to the C1–C3 cards</li><li><strong>System response:</strong> Shows four colour-plus-label cards</li><li><strong>Feedback:</strong> Plain-language meaning for each rating</li></ul></div><div class="card"><span class="num">03 Search</span><ul><li><strong>User action:</strong> Types, speaks or picks on the map</li><li><strong>System response:</strong> Suggests matching buildings while typing</li><li><strong>Feedback:</strong> Visible "listening" state; heard text is editable</li></ul></div><div class="card"><span class="num">04 Review</span><ul><li><strong>User action:</strong> Opens the building record</li><li><strong>System response:</strong> Shows rating, notices, history and location</li><li><strong>Feedback:</strong> "Not supplied" wherever data is missing</li></ul></div><div class="card"><span class="num">05 Act</span><ul><li><strong>User action:</strong> Shares, prints, requests or asks for help</li><li><strong>System response:</strong> Creates a share link or a request ID</li><li><strong>Feedback:</strong> Confirmation and a trackable status</li></ul></div></div>
       <p class="flow-note"><b>ERROR PATH</b>&nbsp; No match → "This is not a safety verdict" → Search again · Request verification · Track · Help (1916)</p>
     </div>
     <div class="pills reveal">
@@ -198,12 +207,13 @@
     <div class="eyebrow reveal"><span>03 · VR Environment</span></div>
     <h2 class="h2 reveal">Walk into a Mumbai ward office. In VR.</h2>
     <p class="lede reveal">To test the kiosk where it would actually live, we built a walkable BMC ward office: cream walls, terrazzo floors and wooden counters. The kiosk stands beside reception, visible from the entrance, where staff can point visitors to it. Over three iterations it became the Final Office VR, built with Three.js and WebXR for both desktop and headsets.</p>
-    <div class="grid g3 block reveal">
+    <div class="grid g3 block reveal stats">
       <div class="stat"><b>11</b><span>Interactive kiosk screens</span></div>
       <div class="stat"><b>3</b><span>Languages · English, Hindi, Marathi</span></div>
       <div class="stat"><b>3</b><span>VR iterations, ending in Final Office VR</span></div>
     </div>
-    <div class="grid g2 block reveal">
+    
+    <div class="grid g2 block reveal swipe media">
       <figure class="wide"><img src="bmc/vr-entrance.jpg" alt="VR: entering the ward office" loading="lazy"><figcaption>Entering the ward office</figcaption></figure>
       <figure class="wide"><img src="bmc/vr-hall.jpg" alt="VR: the kiosk beside the enquiry counter" loading="lazy"><figcaption>The kiosk beside the enquiry counter</figcaption></figure>
       <figure class="wide"><img src="bmc/vr-enquiry.jpg" alt="VR: the receptionist at the counter" loading="lazy"><figcaption>Reception points visitors to the kiosk</figcaption></figure>
@@ -222,13 +232,13 @@
     <h2 class="h2 reveal">From three iterations to one kiosk.</h2>
     <p class="lede reveal">A freestanding kiosk in BMC's identity, with the screen at <strong>960 mm</strong> and a 20° tilt so it can be read standing and reached from a wheelchair. It adds push-to-talk, speakers and a printer for a take-home copy.</p>
     <div class="block reveal"><span class="sub-label">Iterations</span></div>
-    <div class="grid g3 reveal">
+    <div class="grid g3 reveal keep2">
       <figure class="tile"><img src="bmc/concept-1.jpg" alt="Iteration 1: kiosk with separate keyboard and printer base" loading="lazy"><figcaption><b>01</b>Keyboard &amp; printer base</figcaption></figure>
       <figure class="tile"><img src="bmc/concept-3.jpg" alt="Iteration 2: curved column kiosk" loading="lazy"><figcaption><b>02</b>Curved column</figcaption></figure>
       <figure class="tile"><img src="bmc/concept-2.jpg" alt="Iteration 3: upright BMC kiosk with front printer" loading="lazy"><figcaption><b>03</b>Upright, front printer</figcaption></figure>
     </div>
     <div class="block reveal"><span class="sub-label">Final kiosk</span></div>
-    <div class="grid g4 reveal">
+    <div class="grid g4 reveal keep2">
       <figure class="tile"><img src="bmc/final-front.jpg" alt="Final kiosk, front three-quarter view" loading="lazy"><figcaption>Front</figcaption></figure>
       <figure class="tile"><img src="bmc/final-angle.jpg" alt="Final kiosk, angled view" loading="lazy"><figcaption>Angled</figcaption></figure>
       <figure class="tile"><img src="bmc/final-side.jpg" alt="Final kiosk, side profile" loading="lazy"><figcaption>Side · 20° tilt</figcaption></figure>
@@ -241,7 +251,8 @@
     <div class="eyebrow reveal"><span>05 · Audit &amp; Next Steps</span></div>
     <h2 class="h2 reveal">From one prototype to every ward in Mumbai.</h2>
     <p class="lede reveal">We audited our own design against six inclusive design principles, WCAG 2.2 and India's GIGW guidelines, then turned the gaps into a roadmap.</p>
-    <div class="grid g3 block reveal">
+    
+    <div class="grid g3 block reveal swipe">
       <div class="card"><span class="rating good">Good</span><h4 style="margin-top:.9rem">Give control</h4><p>Next: stop, pause and replay for read-aloud.</p></div>
       <div class="card"><span class="rating strong">Strong</span><h4 style="margin-top:.9rem">Offer choice</h4><p>Next: keep the list route as complete as the map.</p></div>
       <div class="card"><span class="rating good">Good</span><h4 style="margin-top:.9rem">Consider situation</h4><p>Next: test reach, glare and audio on the real kiosk.</p></div>
@@ -257,7 +268,7 @@
     </div>
     <div class="outcome block reveal">
       <blockquote>"The law isn't broken. The interaction is. Inclusion means equal routes through the journey, not a separate 'accessibility mode'."</blockquote>
-      <div class="grid g3">
+      <div class="grid g3 mini3">
         <div class="card"><b>24</b><p>Ward offices, each ready for a kiosk</p></div>
         <div class="card"><b>↓</b><p>Fewer repeat counter queries</p></div>
         <div class="card"><b>↑</b><p>Decisions made before the monsoon</p></div>
