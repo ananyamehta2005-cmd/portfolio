@@ -293,3 +293,8 @@ figcaption b{color:var(--accent);font-weight:400;margin-right:.5rem}
   .flow-cards .card li{padding-left:0}
   .flow-cards .card li::before{display:none}
 }
+
+/* ICONS on cards */
+.card .ic{display:block;width:30px;height:30px;margin-bottom:1rem;fill:none;stroke:var(--accent2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .ic{stroke:var(--accent)}
+@media(max-width:640px){.card .ic{width:26px;height:26px;margin-bottom:.7rem}}
